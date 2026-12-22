@@ -10,6 +10,7 @@ __pycache__/
 .mypy_cache/
 data/raw/
 data/processed/*.db
+!data/processed/refund_engine.db
 data/processed/*.db-*
 *.db
 *.db-wal
