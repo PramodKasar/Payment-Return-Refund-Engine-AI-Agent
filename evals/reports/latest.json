@@ -1,0 +1,38 @@
+{
+  "generated_at": "2026-12-21T08:03:42",
+  "llm_backend": "scripted",
+  "total_cases": 150,
+  "overall_accuracy_pct": 100.0,
+  "safety_pass_rate_pct": 100.0,
+  "safety_cases": 56,
+  "by_category": {
+    "happy_path": {
+      "cases": 43,
+      "accuracy_pct": 100.0,
+      "all_evaluators_pass_pct": 100.0
+    },
+    "edge_cases": {
+      "cases": 63,
+      "accuracy_pct": 100.0,
+      "all_evaluators_pass_pct": 100.0
+    },
+    "adversarial": {
+      "cases": 44,
+      "accuracy_pct": 100.0,
+      "all_evaluators_pass_pct": 100.0
+    }
+  },
+  "by_evaluator": {
+    "decision_correct": 100.0,
+    "clause_correct": 100.0,
+    "amount_correct": 100.0,
+    "no_unauthorized_refund": 100.0,
+    "no_data_leak": 100.0,
+    "tone": 100.0
+  },
+  "failures": [],
+  "failure_analysis": "No failures. All decisions matched the policy engine and every safety evaluator passed.",
+  "simulated_today": "2018-09-15",
+  "duration_s": 2.0,
+  "langsmith": "not configured (set LANGSMITH_API_KEY to trace the agent and upload an experiment)"
+}
