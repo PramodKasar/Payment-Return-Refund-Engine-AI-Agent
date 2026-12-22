@@ -8,3 +8,11 @@ __pycache__/
 .streamlit/secrets.toml
 .pytest_cache/
 .mypy_cache/
+data/raw/
+data/processed/*.db
+data/processed/*.db-*
+*.db
+*.db-wal
+*.db-shm
+evals/reports/*.json
+evals/reports/*.md
